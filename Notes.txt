@@ -1,0 +1,80 @@
+Remember
+- null means intentionally empty.
+- undefined means value not assigned.
+- typeof null returns "object" due to a historical JavaScript behavior.
+
+Correct way:
+let a = 100n;
+let b = 200;
+
+console.log(a + BigInt(b)); // 300n
+
+Loops are used to execute a block of code repeatedly until a specified condition is satisfied.
+
+Types of Loops in JavaScript
+JavaScript provides these commonly used loops:
+1. for loop - A for loop is used when you know how many times you want to execute the code.
+for (initialization; condition; increment/decrement) {
+    // Code
+}
+
+2. while loop-A while loop executes as long as the condition is true.
+while (condition) {
+    // Code
+}
+
+3. do...while loop - This loop executes the code at least once, even if the condition is false.
+do {
+    // Code
+} while (condition);
+
+4. for...of loop -This loop is used to iterate over iterable values such as arrays and strings.
+5. for...in loop - This loop is primarily used to iterate over the keys or property names of an object.
+6. forEach() method - forEach() is an array method used to execute a function for each array element.
+
+- for...in → Used mainly for object properties (keys).
+- for...of → Used for iterable values (arrays, strings, sets, maps).
+- for...in does not directly iterate Set or Map values.
+
+break - break terminates the loop immediately.
+continue - continue skips the current iteration and moves to the next iteration.
+
+What is a Function?
+A function is a block of reusable code that performs a specific task.
+Instead of writing the same code multiple times, we can create a function and call it whenever required.
+
+Types of Functions in JavaScript
+We will cover these types:
+1. Simple Function
+2. Function with Parameters
+3. Function with Return
+4. Function with Default Parameters
+5. Function Expression
+6. Anonymous Function
+7. Arrow Function
+8. Callback Function - A callback is a function passed as an argument to another function.
+9. Immediately Invoked Function Expression (IIFE)
+10. Nested Function
+11. Recursive Function
+12. Rest Parameters
+13. Higher-Order Function
+14. Generator Function
+15. Async Function
+
+Difference between console.log and return
+console.log()	                            return
+Displays output	                            Returns a value
+Does not send a result back to the caller	Sends a result back
+Mainly used for debugging/output	        Used for calculations and reusable results
+
+Important: Normal Function vs Arrow Function
+Normal function	                        Arrow function
+Uses function keyword	                Uses =>
+Has its own this	                    Inherits this from surrounding scope
+Can be used as constructor with new	     Cannot be used as constructor
+Has its own arguments	                 Does not have its own arguments
+Can be named or anonymous	             Commonly assigned to variables
+
+
+
+

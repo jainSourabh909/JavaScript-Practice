@@ -1,0 +1,62 @@
+// node '.\Data Types\08Symbol'
+
+
+// 1. Creating Symbols
+let id1 = Symbol("userID");
+let id2 = Symbol("userID");
+
+console.log("Symbol 1:", id1);
+console.log("Symbol 2:", id2);
+
+// 2. Checking uniqueness
+console.log("Are Symbols equal:", id1 === id2);
+
+// 3. Checking data type
+console.log("Data type:", typeof id1);
+
+// 4. Getting description
+console.log("Description:", id1.description);
+
+// 5. Converting Symbol to string
+console.log("To String:", id1.toString());
+
+// 6. Getting primitive value
+console.log("Value Of:", id1.valueOf());
+
+// 7. Symbol.for() - Global Symbol
+let globalId1 = Symbol.for("userID");
+let globalId2 = Symbol.for("userID");
+
+console.log("Global Symbol 1:", globalId1);
+console.log("Global Symbol 2:", globalId2);
+
+// 8. Checking global Symbol equality
+console.log("Global Symbols equal:", globalId1 === globalId2);
+
+// 9. Symbol.keyFor()
+console.log("Global Key:", Symbol.keyFor(globalId1));
+
+// 10. Using Symbol as an object key
+let user = {
+    name: "Sourabh",
+    [id1]: 101
+};
+
+console.log("User Name:", user.name);
+console.log("User ID:", user[id1]);
+
+// 11. Symbol.iterator
+let numbers = [10, 20, 30];
+
+let iterator = numbers[Symbol.iterator]();
+
+console.log("Iterator 1:", iterator.next());
+console.log("Iterator 2:", iterator.next());
+console.log("Iterator 3:", iterator.next());
+
+// 12. Symbol.toStringTag
+let obj = {
+    [Symbol.toStringTag]: "MyObject"
+};
+
+console.log("Object Tag:", Object.prototype.toString.call(obj));
